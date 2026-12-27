@@ -1,6 +1,14 @@
 # Share-Anywhere
 
-<p align="center">   <strong>Seamless file sharing across devices.</strong>   <br />   A hybrid file-sharing platform combining peer-to-peer communication and cloud infrastructure.   <br /><br />   <a href="[https://share-anywhere.vercel.app/](https://share-anywhere.vercel.app/)">Live Demo</a> ·   <a href="API_DOCUMENTATION.md">API Documentation</a> ·   <a href="[https://github.com/pramay88/Share-Anywhere/issues](https://github.com/pramay88/Share-Anywhere/issues)">Report an Issue</a> </p>
+<p align="center">
+  <strong>Seamless file sharing across devices.</strong>
+  <br />
+  A hybrid file-sharing platform combining peer-to-peer communication and cloud infrastructure.
+  <br /><br />
+  <a href="https://share-anywhere.vercel.app/">Live</a> ·
+  <a href="API_DOCUMENTATION.md">API Documentation</a> ·
+  <a href="https://github.com/pramay88/Share-Anywhere/issues">Report an Issue</a>
+</p>
 
 ---
 
@@ -35,48 +43,23 @@ It combines WebRTC-based peer-to-peer communication with cloud-backed file stora
 
 ## Tech Stack
 
-| Category      | Technologies                              |
-| ------------- | ----------------------------------------- |
-| Frontend      | React, TypeScript, Vite                   |
-| Styling       | Tailwind CSS, Radix UI                    |
-| Backend       | Node.js, Express                          |
-| Database      | Firebase Firestore                        |
-| Cloud Storage | Cloudinary                                |
-| Communication | WebRTC, PeerJS                            |
-| Validation    | Zod                                       |
-| Testing       | Vitest, React Testing Library, Playwright |
-| Deployment    | Vercel                                    |
+| Category | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| Styling | Tailwind CSS, Radix UI |
+| Backend | Node.js, Express |
+| Database | Firebase Firestore |
+| Cloud Storage | Cloudinary |
+| Communication | WebRTC, PeerJS |
+| Validation | Zod |
+| Testing | Vitest, React Testing Library, Playwright |
+| Deployment | Vercel |
 
 ## Architecture
 
-Share-Anywhere uses a hybrid architecture combining browser-based peer-to-peer communication and cloud-backed file-sharing workflows.
+Share-Anywhere uses a hybrid architecture combining browser-based peer-to-peer communication with cloud-backed file-sharing workflows.
 
-```mermaid
-flowchart TB
-    U[User / Browser]
-
-    subgraph Client
-        UI[React Application]
-        P2P[PeerJS / WebRTC]
-    end
-
-    subgraph Backend
-        API[Express API]
-        SM[Share Management]
-    end
-
-    subgraph Services
-        DB[(Firebase Firestore)]
-        CDN[Cloudinary]
-    end
-
-    U --> UI
-    UI <--> P2P
-    UI <--> API
-    API --> SM
-    SM <--> DB
-    UI --> CDN
-```
+The frontend handles user interactions and peer communication, while the backend manages share creation, metadata, validation and cloud upload coordination.
 
 For API endpoints and request/response specifications, see [API_DOCUMENTATION.md](./API_DOCUMENTATION.md).
 
@@ -153,5 +136,5 @@ Distributed under the MIT License. See [LICENSE](./LICENSE) for details.
 ---
 
 <p align="center">
-&#x20; If you find Share-Anywhere useful, consider giving it a ⭐.
+  If you find Share-Anywhere useful, consider giving it a ⭐.
 </p>
